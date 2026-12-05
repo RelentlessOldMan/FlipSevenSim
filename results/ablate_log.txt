@@ -1,0 +1,51 @@
+    0 Error(s)
+2p, fair share 50.00 %         vs simple field   vs tuned field
+  tuned                          54.58 %          49.99 %
+  - must-beat                    52.57 %          47.27 %
+  - lock the win                 53.03 %          49.67 %
+  - danger                       54.31 %          49.51 %
+  - gap bands                    53.99 %          49.43 %
+  must-beat only                 52.45 %          48.80 %
+  table rule                     54.24 %          49.49 %
+  simple                         49.97 %          45.44 %
+done in 48.0s
+4p, fair share 25.00 %         vs simple field   vs tuned field
+  tuned                          28.53 %          24.99 %
+  - must-beat                    26.57 %          22.96 %
+  - lock the win                 27.66 %          24.64 %
+  - danger                       28.57 %          24.78 %
+  - gap bands                    28.27 %          24.82 %
+  must-beat only                 27.28 %          24.08 %
+  table rule                     28.70 %          24.96 %
+  simple                         25.01 %          21.77 %
+done in 125.8s
+3p, fair share 33.33 %         vs simple field   vs tuned field
+  tuned                          37.33 %          33.31 %
+  - must-beat                    35.25 %          30.92 %
+  - lock the win                 36.45 %          33.03 %
+  - danger                       37.27 %          32.95 %
+  - gap bands                    36.91 %          33.07 %
+  must-beat only                 35.62 %          32.20 %
+  table rule                     37.49 %          33.34 %
+  simple                         33.31 %          29.48 %
+done in 63.0s
+5p, fair share 20.00 %         vs simple field   vs tuned field
+  tuned                          23.13 %          19.97 %
+  - must-beat                    21.29 %          18.15 %
+  - lock the win                 22.45 %          19.72 %
+  - danger                       23.11 %          19.71 %
+  - gap bands                    22.87 %          19.96 %
+  must-beat only                 22.08 %          19.27 %
+  table rule                     23.22 %          20.04 %
+  simple                         20.00 %          17.24 %
+done in 137.9s
+6p, fair share 16.67 %         vs simple field   vs tuned field
+  tuned                          19.86 %          16.67 %
+  - must-beat                    18.08 %          14.86 %
+  - lock the win                 18.98 %          16.33 %
+  - danger                       19.61 %          16.36 %
+  - gap bands                    19.72 %          16.61 %
+  must-beat only                 18.70 %          16.07 %
+  table rule                     19.68 %          16.75 %
+  simple                         16.68 %          13.92 %
+done in 170.8s

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flip 7 Strategy Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Shared look for the FarkleSim and FlipSevenSim strategy guides. Keep identical in both guide.html files. */
+/* Layout: one 760px reading column; the "At the table" rules are the only boxed card. */
+:root {
+  --bg: #f6f7f4; --fg: #1c2326; --muted: #5d686c; --line: #d9dedb; --panel: #ffffff;
+  --accent: #1f6f5c; --accent-soft: #dcebe5; --warn: #b5532a;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", Consolas, "Courier New", monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14181a; --fg: #e6ebe8; --muted: #9aa6a8; --line: #2a3235; --panel: #1b2124;
+    --accent: #5cc0a3; --accent-soft: #1d3530; --warn: #e98a5f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14181a; --fg: #e6ebe8; --muted: #9aa6a8; --line: #2a3235; --panel: #1b2124;
+  --accent: #5cc0a3; --accent-soft: #1d3530; --warn: #e98a5f; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 var(--body); }
+main { max-width: 760px; margin: 0 auto; padding-inline: 16px; padding-block: 40px 56px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.2; text-wrap: balance; margin: 0; }
+h1 { font-size: 2.3rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; margin-top: 2.6rem; margin-bottom: 0.8rem; }
+h3 { font-size: 1.1rem; margin-top: 1.6rem; margin-bottom: 0.5rem; }
+p, li { max-width: 65ch; }
+p { margin: 0.6rem 0; }
+.lede { color: var(--muted); font-size: 1.05rem; margin-top: 0.5rem; }
+.eyebrow { font: 600 0.75rem/1 var(--body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+a { color: var(--accent); }
+code, .num { font-family: var(--mono); font-size: 0.86em; font-variant-numeric: tabular-nums; }
+.table-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 22px; margin-top: 1rem; }
+.table-card ol, .table-card ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.55rem; }
+.table-card strong { color: var(--accent); }
+.dont { color: var(--warn); font-weight: 600; }
+.scroll { overflow-x: auto; margin: 0.8rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+th { font-weight: 600; color: var(--muted); font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+tr.hl td { background: var(--accent-soft); font-weight: 600; }
+figure { margin: 1rem 0; }
+figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.3rem; }
+svg.chart { width: 100%; height: auto; display: block; }
+svg.chart .grid { stroke: var(--line); stroke-width: 1; }
+svg.chart .tick, svg.chart .axis { fill: var(--muted); font: 12px var(--mono); }
+svg.chart .axis { font-family: var(--body); font-size: 13px; }
+svg.chart .lab { fill: var(--fg); font: 600 13px var(--body); }
+svg.chart .line { fill: none; stroke: var(--accent); stroke-width: 2; }
+svg.chart .dot { fill: var(--accent); stroke: var(--bg); stroke-width: 2; }
+svg.chart .band { fill: var(--accent-soft); }
+svg.chart .bar1 { fill: var(--accent); }
+svg.chart .bar2 { fill: var(--muted); opacity: 0.45; }
+svg.chart .hit { fill: transparent; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--muted); font-size: 0.9rem; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">Strategy guide</div>
+<h1>Flip 7 Strategy Guide</h1>
+<p class="lede">When to stop drawing and who gets your Flip Three, from millions of simulated games to 200. No card counting.</p>
+
+<h2>At the table</h2>
+<div class="table-card">
+<ol>
+<li><strong>Stop when your points this round reach</strong> 25 (2 players), 28 (3p), 29 (4p) or 30 (5–6p).</li>
+<li><strong>Adjust for the score:</strong> behind the leading opponent by 40+, stop 5 later; ahead of everyone by 40+, stop 5 sooner. If any opponent is at 160+, stop 5 later.</li>
+<li><strong>Must beat:</strong> if an opponent has stopped and will finish at 200+, keep drawing until you pass them.</li>
+<li><strong>Lock the win:</strong> at 200+ and at least 25 ahead of every opponent's total plus what they are showing, stop.</li>
+<li><strong>Holding a Second Chance:</strong> always draw (rules 3 and 4 still apply).</li>
+<li><strong>Flip Three:</strong> give it to the opponent leading the game who is still drawing. <span class="dont">Never keep it</span> while anyone else is in, even as your first card. Take it yourself only when you are the last one drawing.</li>
+</ol>
+</div>
+
+<h2>Rules modelled</h2>
+<ul>
+<li>91-card deck: number cards 0–12 (n copies of n, one 0), +2/+4/+6/+8/+10, x2, 3 Flip Three, 3 Second Chance. Freeze cards are removed.</li>
+<li>Score is the number total (doubled by x2) plus modifiers, +15 for seven different numbers, which also ends the round.</li>
+<li>One deck per game, never shuffled between rounds. The discard pile goes back in only when the deck runs out.</li>
+<li>Flip Three drawn during a Flip Three is played afterwards by its target. A second Second Chance passes to another player still in.</li>
+<li>Games go to 200; a tie at the top plays another round.</li>
+</ul>
+
+<h2>How much it's worth</h2>
+<p>Win rate for one player using the full rule set (rules 1–6) against players who only use a fixed stop number. A fixed stop number wins exactly its fair share.</p>
+<div class="scroll"><table>
+<thead><tr><th>Strategy</th><th class="n">2p</th><th class="n">3p</th><th class="n">4p</th><th class="n">5p</th><th class="n">6p</th></tr></thead>
+<tbody>
+<tr><td>Fixed stop number (fair share)</td><td class="n">50.0%</td><td class="n">33.3%</td><td class="n">25.0%</td><td class="n">20.0%</td><td class="n">16.7%</td></tr>
+<tr><td>Plus must beat only</td><td class="n">52.5%</td><td class="n">35.6%</td><td class="n">27.3%</td><td class="n">22.1%</td><td class="n">18.7%</td></tr>
+<tr class="hl"><td>Full rule set</td><td class="n">54.2%</td><td class="n">37.5%</td><td class="n">28.7%</td><td class="n">23.2%</td><td class="n">19.7%</td></tr>
+<tr><td>Fully tuned by computer</td><td class="n">54.6%</td><td class="n">37.3%</td><td class="n">28.5%</td><td class="n">23.1%</td><td class="n">19.9%</td></tr>
+</tbody></table></div>
+<p>Most of the gain comes at the end of the game. Taking out one rule at a time costs about:</p>
+<ul>
+<li>must beat: 1.8–2.0 pts of win rate;</li>
+<li>lock the win: 0.7–1.5 pts;</li>
+<li>ahead/behind by 40+: 0.1–0.6 pts;</li>
+<li>opponent at 160+: 0–0.3 pts.</li>
+</ul>
+<p>The computer-tuned version uses finer steps; rounding it to the steps above lost nothing measurable.</p>
+
+<h2>Also good to know</h2>
+<h3>The stop number is a flat hilltop</h3>
+<figure>
+<svg class="chart" viewBox="0 0 680 250" role="img" aria-label="Average points per round by stop number, solo play. Peak 21.5 at 25 to 26."><line class="grid" x1="44" x2="664" y1="214.0" y2="214.0"/><text class="tick" x="36" y="218.0" text-anchor="end">17</text><line class="grid" x1="44" x2="664" y1="174.0" y2="174.0"/><text class="tick" x="36" y="178.0" text-anchor="end">18</text><line class="grid" x1="44" x2="664" y1="134.0" y2="134.0"/><text class="tick" x="36" y="138.0" text-anchor="end">19</text><line class="grid" x1="44" x2="664" y1="94.0" y2="94.0"/><text class="tick" x="36" y="98.0" text-anchor="end">20</text><line class="grid" x1="44" x2="664" y1="54.0" y2="54.0"/><text class="tick" x="36" y="58.0" text-anchor="end">21</text><line class="grid" x1="44" x2="664" y1="14.0" y2="14.0"/><text class="tick" x="36" y="18.0" text-anchor="end">22</text><text class="tick" x="67.8" y="232" text-anchor="middle">15</text><text class="tick" x="187.1" y="232" text-anchor="middle">20</text><text class="tick" x="306.3" y="232" text-anchor="middle">25</text><text class="tick" x="425.5" y="232" text-anchor="middle">30</text><text class="tick" x="544.8" y="232" text-anchor="middle">35</text><text class="tick" x="664.0" y="232" text-anchor="middle">40</text><text class="axis" x="354.0" y="246" text-anchor="middle">stop at (points this round)</text><rect class="band" x="294.4" y="14" width="47.7" height="200"/><polyline class="line" points="44.0,165.6 67.8,149.2 91.7,131.6 115.5,114.1 139.4,98.2 163.2,81.7 187.1,67.5 210.9,56.2 234.8,47.6 258.6,39.8 282.5,37.0 306.3,33.0 330.2,32.5 354.0,33.3 377.8,37.3 401.7,42.8 425.5,50.2 449.4,59.5 473.2,71.0 497.1,82.3 520.9,95.9 544.8,108.5 568.6,122.5 592.5,138.6 616.3,155.7 640.2,174.3 664.0,192.5"/><circle class="hit" cx="44.0" cy="165.6" r="9"><title>Stop at 14: 18.21 points per round</title></circle><circle class="hit" cx="67.8" cy="149.2" r="9"><title>Stop at 15: 18.62 points per round</title></circle><circle class="hit" cx="91.7" cy="131.6" r="9"><title>Stop at 16: 19.06 points per round</title></circle><circle class="hit" cx="115.5" cy="114.1" r="9"><title>Stop at 17: 19.50 points per round</title></circle><circle class="hit" cx="139.4" cy="98.2" r="9"><title>Stop at 18: 19.89 points per round</title></circle><circle class="hit" cx="163.2" cy="81.7" r="9"><title>Stop at 19: 20.31 points per round</title></circle><circle class="hit" cx="187.1" cy="67.5" r="9"><title>Stop at 20: 20.66 points per round</title></circle><circle class="hit" cx="210.9" cy="56.2" r="9"><title>Stop at 21: 20.94 points per round</title></circle><circle class="hit" cx="234.8" cy="47.6" r="9"><title>Stop at 22: 21.16 points per round</title></circle><circle class="hit" cx="258.6" cy="39.8" r="9"><title>Stop at 23: 21.36 points per round</title></circle><circle class="hit" cx="282.5" cy="37.0" r="9"><title>Stop at 24: 21.42 points per round</title></circle><circle class="hit" cx="306.3" cy="33.0" r="9"><title>Stop at 25: 21.52 points per round</title></circle><circle class="hit" cx="330.2" cy="32.5" r="9"><title>Stop at 26: 21.54 points per round</title></circle><circle class="hit" cx="354.0" cy="33.3" r="9"><title>Stop at 27: 21.52 points per round</title></circle><circle class="hit" cx="377.8" cy="37.3" r="9"><title>Stop at 28: 21.42 points per round</title></circle><circle class="hit" cx="401.7" cy="42.8" r="9"><title>Stop at 29: 21.28 points per round</title></circle><circle class="hit" cx="425.5" cy="50.2" r="9"><title>Stop at 30: 21.10 points per round</title></circle><circle class="hit" cx="449.4" cy="59.5" r="9"><title>Stop at 31: 20.86 points per round</title></circle><circle class="hit" cx="473.2" cy="71.0" r="9"><title>Stop at 32: 20.57 points per round</title></circle><circle class="hit" cx="497.1" cy="82.3" r="9"><title>Stop at 33: 20.29 points per round</title></circle><circle class="hit" cx="520.9" cy="95.9" r="9"><title>Stop at 34: 19.95 points per round</title></circle><circle class="hit" cx="544.8" cy="108.5" r="9"><title>Stop at 35: 19.64 points per round</title></circle><circle class="hit" cx="568.6" cy="122.5" r="9"><title>Stop at 36: 19.29 points per round</title></circle><circle class="hit" cx="592.5" cy="138.6" r="9"><title>Stop at 37: 18.89 points per round</title></circle><circle class="hit" cx="616.3" cy="155.7" r="9"><title>Stop at 38: 18.46 points per round</title></circle><circle class="hit" cx="640.2" cy="174.3" r="9"><title>Stop at 39: 17.99 points per round</title></circle><circle class="hit" cx="664.0" cy="192.5" r="9"><title>Stop at 40: 17.54 points per round</title></circle><circle class="dot" cx="330.2" cy="32.5" r="5"/><text class="lab" x="330.2" y="20.5" text-anchor="middle">21.5 at 25–26</text></svg>
+<figcaption>Average points per round, one player alone, by stop number (1M rounds each, always drawing with a Second Chance). Anywhere from 23 to 29 is within 0.2 points of the best.</figcaption>
+</figure>
+<p>With more players you stop later, because only the best score at the table wins. In head-to-head play the best stop number moves by 1–2 from run to run, so anything within ±2 of the number in rule 1 is fine.</p>
+
+<h3>Your bust chance</h3>
+<p>Chance to bust on the next card is about your number total ÷ 91: at 20 it is about 22%, at 30 about 32%.</p>
+<figure>
+<svg class="chart" viewBox="0 0 680 250" role="img" aria-label="Chance to bust on the next card by number total showing."><line class="grid" x1="44" x2="664" y1="214.0" y2="214.0"/><text class="tick" x="36" y="218.0" text-anchor="end">0%</text><line class="grid" x1="44" x2="664" y1="164.0" y2="164.0"/><text class="tick" x="36" y="168.0" text-anchor="end">25%</text><line class="grid" x1="44" x2="664" y1="114.0" y2="114.0"/><text class="tick" x="36" y="118.0" text-anchor="end">50%</text><line class="grid" x1="44" x2="664" y1="64.0" y2="64.0"/><text class="tick" x="36" y="68.0" text-anchor="end">75%</text><line class="grid" x1="44" x2="664" y1="14.0" y2="14.0"/><text class="tick" x="36" y="18.0" text-anchor="end">100%</text><g><title>Number total 0–4: 0% next card, 21% within 3 cards</title><rect class="bar2" x="50.8" y="172.9" width="20.3" height="41.1" rx="2"/><rect class="bar1" x="73.3" y="213.5" width="20.3" height="1.0" rx="2"/></g><text class="tick" x="72.2" y="232" text-anchor="middle">0</text><g><title>Number total 5–9: 7% next card, 37% within 3 cards</title><rect class="bar2" x="107.1" y="140.3" width="20.3" height="73.7" rx="2"/><rect class="bar1" x="129.7" y="200.2" width="20.3" height="13.8" rx="2"/></g><text class="tick" x="128.5" y="232" text-anchor="middle">5</text><g><title>Number total 10–14: 11% next card, 46% within 3 cards</title><rect class="bar2" x="163.5" y="122.8" width="20.3" height="91.2" rx="2"/><rect class="bar1" x="186.0" y="191.2" width="20.3" height="22.8" rx="2"/></g><text class="tick" x="184.9" y="232" text-anchor="middle">10</text><g><title>Number total 15–19: 17% next card, 56% within 3 cards</title><rect class="bar2" x="219.9" y="101.8" width="20.3" height="112.2" rx="2"/><rect class="bar1" x="242.4" y="180.1" width="20.3" height="33.9" rx="2"/></g><text class="tick" x="241.3" y="232" text-anchor="middle">15</text><g><title>Number total 20–24: 22% next card, 64% within 3 cards</title><rect class="bar2" x="276.2" y="86.7" width="20.3" height="127.3" rx="2"/><rect class="bar1" x="298.8" y="170.4" width="20.3" height="43.6" rx="2"/></g><text class="tick" x="297.6" y="232" text-anchor="middle">20</text><g><title>Number total 25–29: 27% next card, 71% within 3 cards</title><rect class="bar2" x="332.6" y="71.4" width="20.3" height="142.6" rx="2"/><rect class="bar1" x="355.1" y="159.7" width="20.3" height="54.3" rx="2"/></g><text class="tick" x="354.0" y="232" text-anchor="middle">25</text><g><title>Number total 30–34: 32% next card, 77% within 3 cards</title><rect class="bar2" x="388.9" y="59.7" width="20.3" height="154.3" rx="2"/><rect class="bar1" x="411.5" y="149.7" width="20.3" height="64.3" rx="2"/></g><text class="tick" x="410.4" y="232" text-anchor="middle">30</text><g><title>Number total 35–39: 38% next card, 82% within 3 cards</title><rect class="bar2" x="445.3" y="49.1" width="20.3" height="164.9" rx="2"/><rect class="bar1" x="467.9" y="138.4" width="20.3" height="75.6" rx="2"/></g><text class="tick" x="466.7" y="232" text-anchor="middle">35</text><g><title>Number total 40–44: 43% next card, 87% within 3 cards</title><rect class="bar2" x="501.7" y="40.4" width="20.3" height="173.6" rx="2"/><rect class="bar1" x="524.2" y="127.3" width="20.3" height="86.7" rx="2"/></g><text class="tick" x="523.1" y="232" text-anchor="middle">40</text><g><title>Number total 45–49: 49% next card, 90% within 3 cards</title><rect class="bar2" x="558.0" y="33.1" width="20.3" height="180.9" rx="2"/><rect class="bar1" x="580.6" y="116.7" width="20.3" height="97.3" rx="2"/></g><text class="tick" x="579.5" y="232" text-anchor="middle">45</text><g><title>Number total 50–54: 55% next card, 93% within 3 cards</title><rect class="bar2" x="614.4" y="27.1" width="20.3" height="186.9" rx="2"/><rect class="bar1" x="636.9" y="104.0" width="20.3" height="110.0" rx="2"/></g><text class="tick" x="635.8" y="232" text-anchor="middle">50</text><text class="axis" x="354.0" y="246" text-anchor="middle">number total showing (start of 5-point band)</text></svg>
+<div class="legend"><span><i style="background:var(--accent)"></i>next card</span><span><i style="background:var(--muted);opacity:.45"></i>within 3 cards (a Flip Three)</span></div>
+<figcaption>Bust chance by number total showing, from a fresh deck (<code>results/busttable.csv</code>).</figcaption>
+</figure>
+
+<h3>Flip Three, case by case</h3>
+<div class="scroll"><table>
+<thead><tr><th>Keep it yourself when…</th><th class="n">Cost</th></tr></thead>
+<tbody>
+<tr><td>your score is low (any cut-off)</td><td class="n">−2 to −3 pts per game*</td></tr>
+<tr><td>it is your first card</td><td class="n">−0.25 to −0.4 pts per keep</td></tr>
+<tr><td>you and every opponent have no cards</td><td class="n">≈ −0.25 pts per keep</td></tr>
+<tr><td>the target has only low cards (total ≤ 3–6)</td><td class="n">≈ 0 (a wash)</td></tr>
+</tbody></table></div>
+<p>* "Always keep it" against "never", in pts of win rate. With 4 players, giving it to the game leader beats giving it to whoever shows the most points this round by +0.14 pts of win rate (±0.03).</p>
+
+<h2>How it was measured</h2>
+<ul>
+<li>Full games to 200 at 2–6 players, simulated in C#. Each comparison uses the same shuffles for both strategies (paired games), so small differences show up.</li>
+<li>Stop numbers: best response, sweeping one player's stop number against a field and then moving the field to it, repeated until it settles (200k games per point).</li>
+<li>Game-state rules: tuned one setting at a time, 2–3 passes at 1M games, then checked at 4M games against fixed-stop players (<code>results/ablate_&lt;n&gt;p.csv</code>).</li>
+<li>Flip Three: 500k–1M games × 6 seeds per rule. ± is one standard error across seeds.</li>
+<li>The bust chance for 3 cards from a fresh deck is computed exactly and matches the simulation (the <code>test</code> mode checks it).</li>
+<li>Reproduce: <code>dotnet bin/Release/net10.0/FlipSevenSim.dll &lt;mode&gt;</code>. The README lists the modes and run times.</li>
+</ul>
+
+<footer>Simulated with FlipSevenSim (C# .NET 10), December 2026.</footer>
+</main>
+</body>
+</html>

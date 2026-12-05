@@ -1,0 +1,4 @@
+variant,winDiff,se,selfPerGame
+"keep if you have no cards",-0.00102,0.00009,0.2782
+"keep if you and your target have no cards",-0.00042,0.00015,0.1497
+"keep if you and every opponent still in have no cards",0.00005,0.00018,0.0860

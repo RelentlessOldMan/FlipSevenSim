@@ -1,0 +1,9 @@
+variant,winVsSimpleField,winVsTunedField
+"tuned",0.19859,0.16667
+"- must-beat",0.18081,0.14862
+"- lock the win",0.18981,0.16326
+"- danger",0.19610,0.16359
+"- gap bands",0.19716,0.16611
+"must-beat only",0.18697,0.16066
+"table rule",0.19682,0.16751
+"simple",0.16684,0.13923

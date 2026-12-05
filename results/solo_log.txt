@@ -1,0 +1,14 @@
+[cw] Started pid 4528 (throttled).
+[cw] Throttled to 1 core at below-normal priority: Overwatch (Overwatch.exe) is running.
+stay>=26 SC>=73  ppr=21.536
+stay>=26 SC>=74  ppr=21.533
+stay>=26 SC>=80  ppr=21.530
+stay>=26 SC>=79  ppr=21.527
+stay>=25 SC>=75  ppr=21.524
+stay>=25 SC>=76  ppr=21.523
+stay>=25 SC>=73  ppr=21.522
+stay>=25 SC>=70  ppr=21.521
+stay>=25 SC>=74  ppr=21.518
+stay>=25 SC>=79  ppr=21.518
+done in 198.0s
+[cw] Exited with code 0.

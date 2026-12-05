@@ -1,0 +1,22 @@
+    0 Error(s)
+ALL TESTS PASSED
+2p  -0.168 +/-0.022  self/game 0.491  per keep -0.34  keep if you have no cards
+2p  -0.085 +/-0.034  self/game 0.361  per keep -0.23  keep if you and your target have no cards
+2p  -0.085 +/-0.034  self/game 0.361  per keep -0.23  keep if you and every opponent still in have no cards
+done in 69.8s
+3p  -0.102 +/-0.024  self/game 0.382  per keep -0.27  keep if you have no cards
+3p  -0.060 +/-0.020  self/game 0.248  per keep -0.24  keep if you and your target have no cards
+3p  -0.074 +/-0.013  self/game 0.211  per keep -0.35  keep if you and every opponent still in have no cards
+done in 166.8s
+4p  -0.092 +/-0.026  self/game 0.329  per keep -0.28  keep if you have no cards
+4p  -0.046 +/-0.028  self/game 0.197  per keep -0.23  keep if you and your target have no cards
+4p  -0.041 +/-0.018  self/game 0.144  per keep -0.28  keep if you and every opponent still in have no cards
+done in 262.0s
+5p  -0.078 +/-0.015  self/game 0.302  per keep -0.26  keep if you have no cards
+5p  -0.021 +/-0.021  self/game 0.171  per keep -0.12  keep if you and your target have no cards
+5p  -0.063 +/-0.023  self/game 0.110  per keep -0.57  keep if you and every opponent still in have no cards
+done in 361.3s
+6p  -0.102 +/-0.009  self/game 0.278  per keep -0.37  keep if you have no cards
+6p  -0.042 +/-0.015  self/game 0.150  per keep -0.28  keep if you and your target have no cards
+6p  +0.005 +/-0.018  self/game 0.086  per keep +0.06  keep if you and every opponent still in have no cards
+done in 449.9s

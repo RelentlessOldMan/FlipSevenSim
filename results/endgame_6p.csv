@@ -1,0 +1,359 @@
+pass,param,value,win
+1,mustBeat,0,0.16673
+1,mustBeat,1,0.18719
+1,lockMargin,-1,0.18719
+1,lockMargin,0,0.19148
+1,lockMargin,5,0.19272
+1,lockMargin,10,0.19399
+1,lockMargin,20,0.19493
+1,lockMargin,30,0.19370
+1,lockMargin,50,0.19041
+1,dangerAt,999,0.19493
+1,dangerAt,130,0.19157
+1,dangerAt,145,0.19350
+1,dangerAt,160,0.19504
+1,dangerAt,170,0.19602
+1,dangerAt,180,0.19550
+1,dangerAt,190,0.19532
+1,dangerOffset,-10,0.17524
+1,dangerOffset,-5,0.18748
+1,dangerOffset,0,0.19493
+1,dangerOffset,5,0.19696
+1,dangerOffset,10,0.19602
+1,dangerOffset,15,0.19348
+1,dangerOffset,20,0.19161
+1,dangerOffset,30,0.18820
+1,dangerOffset,40,0.18774
+1,dangerOffset,60,0.18694
+1,gap 75+ behind,-14,0.19085
+1,gap 75+ behind,-12,0.19263
+1,gap 75+ behind,-10,0.19343
+1,gap 75+ behind,-8,0.19456
+1,gap 75+ behind,-6,0.19527
+1,gap 75+ behind,-4,0.19651
+1,gap 75+ behind,-2,0.19672
+1,gap 75+ behind,0,0.19696
+1,gap 75+ behind,2,0.19694
+1,gap 75+ behind,4,0.19746
+1,gap 75+ behind,6,0.19800
+1,gap 75+ behind,8,0.19727
+1,gap 75+ behind,10,0.19752
+1,gap 75+ behind,12,0.19747
+1,gap 75+ behind,14,0.19803
+1,gap 75+ behind,16,0.19703
+1,gap 75+ behind,18,0.19711
+1,gap 75+ behind,20,0.19788
+1,gap 75+ behind,22,0.19678
+1,gap 75+ behind,24,0.19792
+1,gap 40-75 behind,-14,0.17271
+1,gap 40-75 behind,-12,0.17746
+1,gap 40-75 behind,-10,0.18326
+1,gap 40-75 behind,-8,0.18711
+1,gap 40-75 behind,-6,0.19153
+1,gap 40-75 behind,-4,0.19466
+1,gap 40-75 behind,-2,0.19575
+1,gap 40-75 behind,0,0.19803
+1,gap 40-75 behind,2,0.19800
+1,gap 40-75 behind,4,0.19730
+1,gap 40-75 behind,6,0.19725
+1,gap 40-75 behind,8,0.19695
+1,gap 40-75 behind,10,0.19573
+1,gap 40-75 behind,12,0.19407
+1,gap 40-75 behind,14,0.19321
+1,gap 40-75 behind,16,0.19157
+1,gap 40-75 behind,18,0.19119
+1,gap 40-75 behind,20,0.18972
+1,gap 40-75 behind,22,0.18884
+1,gap 40-75 behind,24,0.18820
+1,gap 15-40 behind,-14,0.16459
+1,gap 15-40 behind,-12,0.17095
+1,gap 15-40 behind,-10,0.17840
+1,gap 15-40 behind,-8,0.18500
+1,gap 15-40 behind,-6,0.18966
+1,gap 15-40 behind,-4,0.19297
+1,gap 15-40 behind,-2,0.19570
+1,gap 15-40 behind,0,0.19803
+1,gap 15-40 behind,2,0.19751
+1,gap 15-40 behind,4,0.19571
+1,gap 15-40 behind,6,0.19463
+1,gap 15-40 behind,8,0.19304
+1,gap 15-40 behind,10,0.19090
+1,gap 15-40 behind,12,0.18891
+1,gap 15-40 behind,14,0.18626
+1,gap 15-40 behind,16,0.18440
+1,gap 15-40 behind,18,0.18150
+1,gap 15-40 behind,20,0.17878
+1,gap 15-40 behind,22,0.17723
+1,gap 15-40 behind,24,0.17547
+1,gap within 15,-14,0.15467
+1,gap within 15,-12,0.16465
+1,gap within 15,-10,0.17593
+1,gap within 15,-8,0.18404
+1,gap within 15,-6,0.18992
+1,gap within 15,-4,0.19557
+1,gap within 15,-2,0.19741
+1,gap within 15,0,0.19803
+1,gap within 15,2,0.19392
+1,gap within 15,4,0.18937
+1,gap within 15,6,0.18431
+1,gap within 15,8,0.17980
+1,gap within 15,10,0.17458
+1,gap within 15,12,0.16947
+1,gap within 15,14,0.16439
+1,gap within 15,16,0.16041
+1,gap within 15,18,0.15637
+1,gap within 15,20,0.15289
+1,gap within 15,22,0.15037
+1,gap within 15,24,0.14781
+1,gap 15-40 ahead,-14,0.19279
+1,gap 15-40 ahead,-12,0.19457
+1,gap 15-40 ahead,-10,0.19608
+1,gap 15-40 ahead,-8,0.19770
+1,gap 15-40 ahead,-6,0.19787
+1,gap 15-40 ahead,-4,0.19842
+1,gap 15-40 ahead,-2,0.19778
+1,gap 15-40 ahead,0,0.19803
+1,gap 15-40 ahead,2,0.19609
+1,gap 15-40 ahead,4,0.19565
+1,gap 15-40 ahead,6,0.19444
+1,gap 15-40 ahead,8,0.19319
+1,gap 15-40 ahead,10,0.19233
+1,gap 15-40 ahead,12,0.19027
+1,gap 15-40 ahead,14,0.18902
+1,gap 15-40 ahead,16,0.18815
+1,gap 15-40 ahead,18,0.18719
+1,gap 15-40 ahead,20,0.18583
+1,gap 15-40 ahead,22,0.18524
+1,gap 15-40 ahead,24,0.18443
+1,gap 40-75 ahead,-14,0.19790
+1,gap 40-75 ahead,-12,0.19781
+1,gap 40-75 ahead,-10,0.19830
+1,gap 40-75 ahead,-8,0.19891
+1,gap 40-75 ahead,-6,0.19867
+1,gap 40-75 ahead,-4,0.19874
+1,gap 40-75 ahead,-2,0.19868
+1,gap 40-75 ahead,0,0.19842
+1,gap 40-75 ahead,2,0.19738
+1,gap 40-75 ahead,4,0.19681
+1,gap 40-75 ahead,6,0.19620
+1,gap 40-75 ahead,8,0.19590
+1,gap 40-75 ahead,10,0.19589
+1,gap 40-75 ahead,12,0.19504
+1,gap 40-75 ahead,14,0.19474
+1,gap 40-75 ahead,16,0.19415
+1,gap 40-75 ahead,18,0.19375
+1,gap 40-75 ahead,20,0.19368
+1,gap 40-75 ahead,22,0.19306
+1,gap 40-75 ahead,24,0.19284
+1,gap 75+ ahead,-14,0.19888
+1,gap 75+ ahead,-12,0.19916
+1,gap 75+ ahead,-10,0.19927
+1,gap 75+ ahead,-8,0.19913
+1,gap 75+ ahead,-6,0.19930
+1,gap 75+ ahead,-4,0.19943
+1,gap 75+ ahead,-2,0.19911
+1,gap 75+ ahead,0,0.19891
+1,gap 75+ ahead,2,0.19890
+1,gap 75+ ahead,4,0.19933
+1,gap 75+ ahead,6,0.19913
+1,gap 75+ ahead,8,0.19912
+1,gap 75+ ahead,10,0.19902
+1,gap 75+ ahead,12,0.19886
+1,gap 75+ ahead,14,0.19877
+1,gap 75+ ahead,16,0.19860
+1,gap 75+ ahead,18,0.19868
+1,gap 75+ ahead,20,0.19868
+1,gap 75+ ahead,22,0.19866
+1,gap 75+ ahead,24,0.19865
+1,stayAt,24,0.17520
+1,stayAt,25,0.18333
+1,stayAt,26,0.18789
+1,stayAt,27,0.19168
+1,stayAt,28,0.19639
+1,stayAt,29,0.19835
+1,stayAt,30,0.19943
+1,stayAt,31,0.19809
+1,stayAt,32,0.19471
+1,stayAt,33,0.19264
+1,stayAt,34,0.18895
+1,stayAt,35,0.18771
+1,stayAt,36,0.18332
+2,mustBeat,0,0.14733
+2,mustBeat,1,0.16679
+2,lockMargin,-1,0.16484
+2,lockMargin,0,0.16370
+2,lockMargin,5,0.16441
+2,lockMargin,10,0.16579
+2,lockMargin,20,0.16679
+2,lockMargin,30,0.16662
+2,lockMargin,50,0.16557
+2,dangerAt,999,0.16434
+2,dangerAt,130,0.16760
+2,dangerAt,145,0.16782
+2,dangerAt,160,0.16791
+2,dangerAt,170,0.16679
+2,dangerAt,180,0.16534
+2,dangerAt,190,0.16464
+2,dangerOffset,-10,0.14757
+2,dangerOffset,-5,0.15842
+2,dangerOffset,0,0.16434
+2,dangerOffset,5,0.16791
+2,dangerOffset,10,0.16771
+2,dangerOffset,15,0.16688
+2,dangerOffset,20,0.16463
+2,dangerOffset,30,0.16198
+2,dangerOffset,40,0.16192
+2,dangerOffset,60,0.16054
+2,gap 75+ behind,-14,0.16232
+2,gap 75+ behind,-12,0.16324
+2,gap 75+ behind,-10,0.16385
+2,gap 75+ behind,-8,0.16615
+2,gap 75+ behind,-6,0.16568
+2,gap 75+ behind,-4,0.16627
+2,gap 75+ behind,-2,0.16667
+2,gap 75+ behind,0,0.16690
+2,gap 75+ behind,2,0.16725
+2,gap 75+ behind,4,0.16778
+2,gap 75+ behind,6,0.16741
+2,gap 75+ behind,8,0.16713
+2,gap 75+ behind,10,0.16727
+2,gap 75+ behind,12,0.16781
+2,gap 75+ behind,14,0.16791
+2,gap 75+ behind,16,0.16749
+2,gap 75+ behind,18,0.16708
+2,gap 75+ behind,20,0.16712
+2,gap 75+ behind,22,0.16685
+2,gap 75+ behind,24,0.16638
+2,gap 40-75 behind,-14,0.14668
+2,gap 40-75 behind,-12,0.15137
+2,gap 40-75 behind,-10,0.15538
+2,gap 40-75 behind,-8,0.15961
+2,gap 40-75 behind,-6,0.16264
+2,gap 40-75 behind,-4,0.16451
+2,gap 40-75 behind,-2,0.16674
+2,gap 40-75 behind,0,0.16791
+2,gap 40-75 behind,2,0.16765
+2,gap 40-75 behind,4,0.16783
+2,gap 40-75 behind,6,0.16743
+2,gap 40-75 behind,8,0.16633
+2,gap 40-75 behind,10,0.16555
+2,gap 40-75 behind,12,0.16467
+2,gap 40-75 behind,14,0.16383
+2,gap 40-75 behind,16,0.16332
+2,gap 40-75 behind,18,0.16217
+2,gap 40-75 behind,20,0.16163
+2,gap 40-75 behind,22,0.16095
+2,gap 40-75 behind,24,0.16041
+2,gap 15-40 behind,-14,0.14146
+2,gap 15-40 behind,-12,0.14680
+2,gap 15-40 behind,-10,0.15298
+2,gap 15-40 behind,-8,0.15792
+2,gap 15-40 behind,-6,0.16202
+2,gap 15-40 behind,-4,0.16463
+2,gap 15-40 behind,-2,0.16664
+2,gap 15-40 behind,0,0.16791
+2,gap 15-40 behind,2,0.16720
+2,gap 15-40 behind,4,0.16634
+2,gap 15-40 behind,6,0.16621
+2,gap 15-40 behind,8,0.16402
+2,gap 15-40 behind,10,0.16235
+2,gap 15-40 behind,12,0.16061
+2,gap 15-40 behind,14,0.15937
+2,gap 15-40 behind,16,0.15707
+2,gap 15-40 behind,18,0.15501
+2,gap 15-40 behind,20,0.15414
+2,gap 15-40 behind,22,0.15245
+2,gap 15-40 behind,24,0.15110
+2,gap within 15,-14,0.13083
+2,gap within 15,-12,0.13898
+2,gap within 15,-10,0.14611
+2,gap within 15,-8,0.15391
+2,gap within 15,-6,0.15953
+2,gap within 15,-4,0.16427
+2,gap within 15,-2,0.16609
+2,gap within 15,0,0.16791
+2,gap within 15,2,0.16493
+2,gap within 15,4,0.16164
+2,gap within 15,6,0.15976
+2,gap within 15,8,0.15535
+2,gap within 15,10,0.15178
+2,gap within 15,12,0.14856
+2,gap within 15,14,0.14438
+2,gap within 15,16,0.14073
+2,gap within 15,18,0.13825
+2,gap within 15,20,0.13590
+2,gap within 15,22,0.13311
+2,gap within 15,24,0.13219
+2,gap 15-40 ahead,-14,0.16115
+2,gap 15-40 ahead,-12,0.16289
+2,gap 15-40 ahead,-10,0.16493
+2,gap 15-40 ahead,-8,0.16481
+2,gap 15-40 ahead,-6,0.16722
+2,gap 15-40 ahead,-4,0.16791
+2,gap 15-40 ahead,-2,0.16716
+2,gap 15-40 ahead,0,0.16737
+2,gap 15-40 ahead,2,0.16718
+2,gap 15-40 ahead,4,0.16619
+2,gap 15-40 ahead,6,0.16518
+2,gap 15-40 ahead,8,0.16470
+2,gap 15-40 ahead,10,0.16359
+2,gap 15-40 ahead,12,0.16224
+2,gap 15-40 ahead,14,0.16103
+2,gap 15-40 ahead,16,0.16062
+2,gap 15-40 ahead,18,0.15871
+2,gap 15-40 ahead,20,0.15809
+2,gap 15-40 ahead,22,0.15810
+2,gap 15-40 ahead,24,0.15726
+2,gap 40-75 ahead,-14,0.16667
+2,gap 40-75 ahead,-12,0.16621
+2,gap 40-75 ahead,-10,0.16767
+2,gap 40-75 ahead,-8,0.16791
+2,gap 40-75 ahead,-6,0.16748
+2,gap 40-75 ahead,-4,0.16775
+2,gap 40-75 ahead,-2,0.16711
+2,gap 40-75 ahead,0,0.16738
+2,gap 40-75 ahead,2,0.16694
+2,gap 40-75 ahead,4,0.16674
+2,gap 40-75 ahead,6,0.16582
+2,gap 40-75 ahead,8,0.16505
+2,gap 40-75 ahead,10,0.16508
+2,gap 40-75 ahead,12,0.16544
+2,gap 40-75 ahead,14,0.16404
+2,gap 40-75 ahead,16,0.16414
+2,gap 40-75 ahead,18,0.16413
+2,gap 40-75 ahead,20,0.16337
+2,gap 40-75 ahead,22,0.16332
+2,gap 40-75 ahead,24,0.16344
+2,gap 75+ ahead,-14,0.16766
+2,gap 75+ ahead,-12,0.16768
+2,gap 75+ ahead,-10,0.16744
+2,gap 75+ ahead,-8,0.16737
+2,gap 75+ ahead,-6,0.16770
+2,gap 75+ ahead,-4,0.16791
+2,gap 75+ ahead,-2,0.16772
+2,gap 75+ ahead,0,0.16782
+2,gap 75+ ahead,2,0.16762
+2,gap 75+ ahead,4,0.16751
+2,gap 75+ ahead,6,0.16780
+2,gap 75+ ahead,8,0.16773
+2,gap 75+ ahead,10,0.16768
+2,gap 75+ ahead,12,0.16789
+2,gap 75+ ahead,14,0.16794
+2,gap 75+ ahead,16,0.16787
+2,gap 75+ ahead,18,0.16774
+2,gap 75+ ahead,20,0.16778
+2,gap 75+ ahead,22,0.16782
+2,gap 75+ ahead,24,0.16777
+2,stayAt,24,0.14536
+2,stayAt,25,0.15127
+2,stayAt,26,0.15568
+2,stayAt,27,0.16107
+2,stayAt,28,0.16342
+2,stayAt,29,0.16600
+2,stayAt,30,0.16794
+2,stayAt,31,0.16688
+2,stayAt,32,0.16529
+2,stayAt,33,0.16385
+2,stayAt,34,0.16175
+2,stayAt,35,0.15998
+2,stayAt,36,0.15823

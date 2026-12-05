@@ -1,0 +1,7 @@
+[cw] Started pid 196788 (full).
+2p CardsInFront<=0 vs never: win diff -0.131 pts (ñ0.015 SE), ppr diff -0.005, self-uses/game 0.499, win diff per self-use -0.26 pts
+3p CardsInFront<=0 vs never: win diff -0.098 pts (ñ0.008 SE), ppr diff -0.010, self-uses/game 0.388, win diff per self-use -0.25 pts
+4p CardsInFront<=0 vs never: win diff -0.086 pts (ñ0.011 SE), ppr diff -0.020, self-uses/game 0.340, win diff per self-use -0.25 pts
+5p CardsInFront<=0 vs never: win diff -0.136 pts (ñ0.011 SE), ppr diff -0.033, self-uses/game 0.321, win diff per self-use -0.42 pts
+6p CardsInFront<=0 vs never: win diff -0.121 pts (ñ0.014 SE), ppr diff -0.043, self-uses/game 0.298, win diff per self-use -0.41 pts
+[cw] Exited with code 0.

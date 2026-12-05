@@ -1,0 +1,53 @@
+[cw] Started pid 28044 (full).
+== 2 players
+[pass 0] stay>=26/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [10,6,2,0,0,-4,-10], danger 170:+5, mustBeat True, lock 20
+          vs previous field: +4.412 pts  (90s)
+[pass 1] stay>=25/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [10,6,2,2,0,-2,-6], danger 160:+5, mustBeat True, lock 30
+          vs previous field: +0.480 pts  (199s)
+[pass 2] stay>=25/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [2,6,2,2,0,-2,0], danger 160:+5, mustBeat True, lock 20
+          vs previous field: +0.025 pts  (305s)
+tuned vs simple field: 54.36 % (simple in same seat 50.02 %, fair 50.00 %)
+simple vs tuned field: 45.62 % (tuned in same seat 49.98 %)
+FINAL 2p: stay>=25/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [2,6,2,2,0,-2,0], danger 160:+5, mustBeat True, lock 20
+done in 316.0s
+== 4 players
+[pass 0] stay>=29/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [4,2,2,0,-2,-6,2], danger 170:+5, mustBeat True, lock 20
+          vs previous field: +4.041 pts  (301s)
+[pass 1] stay>=29/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [4,2,2,0,-2,-6,-8], danger 160:+5, mustBeat True, lock 20
+          vs previous field: +0.230 pts  (640s)
+[pass 2] stay>=29/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [12,2,2,0,-2,-6,-8], danger 160:+5, mustBeat True, lock 30
+          vs previous field: +0.119 pts  (951s)
+tuned vs simple field: 28.55 % (simple in same seat 25.00 %, fair 25.00 %)
+simple vs tuned field: 21.78 % (tuned in same seat 24.99 %)
+FINAL 4p: stay>=29/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [12,2,2,0,-2,-6,-8], danger 160:+5, mustBeat True, lock 30
+done in 986.1s
+[cw] Exited with code 0.
+[cw] Started pid 229060 (full).
+== 3 players
+[pass 0] stay>=28/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [4,2,2,0,-2,-6,-10], danger 170:+5, mustBeat True, lock 20
+          vs previous field: +4.510 pts  (197s)
+[pass 1] stay>=28/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [0,2,2,0,-2,-6,-10], danger 160:+5, mustBeat True, lock 30
+          vs previous field: +0.252 pts  (394s)
+tuned vs simple field: 37.34 % (simple in same seat 33.38 %, fair 33.33 %)
+simple vs tuned field: 29.51 % (tuned in same seat 33.31 %)
+FINAL 3p: stay>=28/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [0,2,2,0,-2,-6,-10], danger 160:+5, mustBeat True, lock 30
+done in 414.3s
+== 5 players
+[pass 0] stay>=30/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [8,0,0,0,0,-8,-2], danger 180:+5, mustBeat True, lock 20
+          vs previous field: +3.331 pts  (361s)
+[pass 1] stay>=30/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [10,0,0,0,-4,-8,-12], danger 160:+5, mustBeat True, lock 30
+          vs previous field: +0.315 pts  (735s)
+tuned vs simple field: 23.18 % (simple in same seat 20.01 %, fair 20.00 %)
+simple vs tuned field: 17.24 % (tuned in same seat 20.00 %)
+FINAL 5p: stay>=30/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [10,0,0,0,-4,-8,-12], danger 160:+5, mustBeat True, lock 30
+done in 775.6s
+== 6 players
+[pass 0] stay>=30/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [14,0,0,0,-4,-8,-4], danger 170:+5, mustBeat True, lock 20
+          vs previous field: +3.270 pts  (469s)
+[pass 1] stay>=30/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [14,0,0,0,-4,-8,14], danger 160:+5, mustBeat True, lock 20
+          vs previous field: +0.115 pts  (956s)
+tuned vs simple field: 19.84 % (simple in same seat 16.67 %, fair 16.67 %)
+simple vs tuned field: 13.92 % (tuned in same seat 16.65 %)
+FINAL 6p: stay>=30/SC>=999, F3 self if Score<=-1, give by Leader, keep if target num<=-1 & total>=0 & own num<=999, gap offsets [14,0,0,0,-4,-8,14], danger 160:+5, mustBeat True, lock 20
+done in 1007.5s
+[cw] Exited with code 0.

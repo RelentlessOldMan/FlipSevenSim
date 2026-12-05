@@ -1,0 +1,31 @@
+[cw] Started pid 33604 (throttled).
+[cw] Throttled to 1 core at below-normal priority: Overwatch (Overwatch.exe) is running.
+[2p iter 0] field -> stay>=25/SC>=999, F3 self if score<=-1  (35s)
+[2p iter 1] field -> stay>=26/SC>=999, F3 self if score<=-1  (65s)
+[2p iter 2] field -> stay>=25/SC>=999, F3 self if score<=-1  (96s)
+[2p iter 3] field -> stay>=26/SC>=999, F3 self if score<=-1  (126s)
+[2p iter 4] field -> stay>=25/SC>=999, F3 self if score<=-1  (157s)
+[2p iter 5] field -> stay>=26/SC>=999, F3 self if score<=-1  (189s)
+done in 188.5s
+[3p iter 0] field -> stay>=27/SC>=999, F3 self if score<=-1  (51s)
+[3p iter 1] field -> stay>=29/SC>=999, F3 self if score<=-1  (108s)
+[3p iter 2] field -> stay>=27/SC>=999, F3 self if score<=-1  (161s)
+[3p iter 3] field -> stay>=29/SC>=999, F3 self if score<=-1  (220s)
+[3p iter 4] field -> stay>=27/SC>=999, F3 self if score<=-1  (280s)
+[3p iter 5] field -> stay>=29/SC>=999, F3 self if score<=-1  (332s)
+done in 332.0s
+[4p iter 0] field -> stay>=29/SC>=999, F3 self if score<=-1  (87s)
+[4p iter 1] field -> stay>=29/SC>=999, F3 self if score<=-1  (181s)
+done in 181.1s
+[5p iter 0] field -> stay>=29/SC>=999, F3 self if score<=-1  (99s)
+[5p iter 1] field -> stay>=31/SC>=999, F3 self if score<=-1  (190s)
+[5p iter 2] field -> stay>=29/SC>=999, F3 self if score<=-1  (279s)
+[5p iter 3] field -> stay>=31/SC>=999, F3 self if score<=-1  (361s)
+[cw] Full speed again.
+[5p iter 4] field -> stay>=29/SC>=999, F3 self if score<=-1  (387s)
+[5p iter 5] field -> stay>=31/SC>=999, F3 self if score<=-1  (400s)
+done in 399.8s
+[6p iter 0] field -> stay>=30/SC>=999, F3 self if score<=-1  (14s)
+[6p iter 1] field -> stay>=30/SC>=999, F3 self if score<=-1  (28s)
+done in 27.8s
+[cw] Exited with code 0.
